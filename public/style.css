@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Arial,sans-serif;background:#f3f7fc;color:#0b2455}
+header{background:#fff;padding:8px 16px;text-align:center}
+header img{height:90px}
+.hero{min-height:480px;background:url(hero.jpg) 70% 20%/cover;display:flex;align-items:center;padding:24px}
+.hero div{max-width:380px;background:#ffffffd9;padding:20px;border-radius:14px}h1{margin:0 0 8px}
+main{max-width:800px;margin:auto;padding:16px}
+.card{background:#fff;padding:20px;border-radius:14px;margin:16px 0;box-shadow:0 4px 16px #0b245514}
+textarea{width:100%;padding:12px;font:inherit;border:1px solid #b8c6dd;border-radius:10px}
+button{background:#f66a0a;color:#fff;border:0;padding:12px 32px;border-radius:10px;font:inherit;cursor:pointer}
+.risk{border-left:8px solid #c8102e}.ok{border-left:8px solid #16803c}.unknown{border-left:8px solid #777}
+.posters{display:flex;flex-wrap:wrap;gap:16px}
+.posters img{flex:1 1 300px;min-width:0;width:100%;border-radius:14px}

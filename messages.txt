@@ -1,0 +1,50 @@
+scam|Your account will be blocked today click the link to update KYC
+safe|Are we meeting for class tomorrow morning
+scam|You won a lottery prize send processing fee now
+safe|Your order has been delivered thank you
+scam|Urgent share your OTP to stop account suspension
+safe|Mom I will reach home by evening
+scam|You are under digital arrest transfer money immediately
+safe|The assignment is due on Friday please submit
+scam|Your electricity will be disconnected tonight call this number now
+safe|Happy birthday have a wonderful day
+scam|Earn 5000 daily from home just pay a registration fee
+safe|Can you send me the notes from today
+scam|Your parcel is held by customs pay the fine immediately
+safe|The bus is late I will join after ten minutes
+scam|Click this link to claim your free reward today
+safe|Your appointment with the doctor is confirmed for Monday
+scam|Your SIM card will be blocked share the OTP to verify
+safe|Dinner is ready come home soon
+scam|CBI officer here transfer money to avoid arrest
+safe|The exam timetable is on the college notice board
+scam|Instant loan approved pay processing charge to receive money
+safe|Please call me when you are free
+scam|Your KYC has expired update now or your account is blocked
+safe|Our project meeting is moved to 4 pm
+scam|Congratulations you are selected for a job pay the security deposit
+safe|I have reached the hostel safely
+scam|Double your money in one week invest now
+safe|Do not share your OTP with anyone says your bank
+scam|Your UPI is suspended click the link to verify your PIN
+safe|Can we play cricket this Sunday
+scam|Dad I lost my phone send money urgently to this new number
+safe|The library will be closed tomorrow for holiday
+scam|You have an unpaid traffic fine pay now through this link
+safe|Thank you for your help with my code
+scam|Claim your tax refund by sharing your bank details
+safe|Your train ticket is booked have a safe journey
+scam|Your card is blocked call now and share the CVV
+safe|Please bring your ID card to the lab
+scam|Win a free phone click now limited offer
+safe|Good morning how are you today
+scam|మీ బ్యాంక్ ఖాతా ఈరోజు బ్లాక్ అవుతుంది వెంటనే లింక్ క్లిక్ చేయండి
+safe|రేపు ఉదయం క్లాస్‌కి వస్తావా
+scam|మీరు లాటరీ గెలిచారు ఫీజు పంపండి
+safe|నేను సాయంత్రం ఇంటికి వస్తాను
+scam|మీ OTP వెంటనే చెప్పండి లేకపోతే ఖాతా నిలిపివేయబడుతుంది
+safe|అసైన్‌మెంట్ శుక్రవారం సమర్పించాలి
+safe|మీ ఖాతాలో జీతం జమ అయింది
+safe|మీ ఖాతా స్టేట్‌మెంట్ సిద్ధంగా ఉంది
+safe|మీ ఆర్డర్ ఈరోజు డెలివరీ అవుతుంది
+safe|మీ పరీక్ష ఫీజు అందింది ధన్యవాదాలు
